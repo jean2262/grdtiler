@@ -17,7 +17,6 @@ dependencies = [
     "xradarsat2",
     "xarray-safe-rcm",
     "xsarsea",
-    "xmlschema>=3.4.3,<4",
 ]
 
 [project.optional-dependencies]
@@ -53,7 +52,6 @@ xarray-safe-s1 = ">=2026.11.18,<2027"
 xradarsat2 = ">=2026.11.18,<2027"
 xarray-safe-rcm = ">=2026.1.0,<2027"
 xsarsea = ">=2.1.2,<3"
-xmlschema = ">=3.4.3,<4"
 
 [tool.pixi.pypi-dependencies]
 grdtiler = { path = ".", editable = true }
