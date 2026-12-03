@@ -34,7 +34,6 @@ requirements:
     - xradarsat2
     - xarray-safe-rcm
     - xsarsea
-    - xmlschema >=3.4.3,<4
 
 tests:
   - python:

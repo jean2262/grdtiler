@@ -18013,6 +18013,5 @@ packages:
   - xradarsat2
   - xarray-safe-rcm
   - xsarsea
-  - xmlschema>=3.4.3,<4
   - pytest ; extra == 'dev'
   - pytest-cov ; extra == 'dev'
